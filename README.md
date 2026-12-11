@@ -2,6 +2,7 @@
 Applied AI for Business Learning Portfolio – Hands-On Projects
 Applied AI Solutions for Business and Technology<br>
 Pradeep Kumar Kairamkonda<br>
+
 Reflection<br>
 
 Throughout this course, I learned how Machine Learning and Artificial Intelligence can be used to solve real-world business problems. I learned about different machine learning techniques, including Classification, Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing.
